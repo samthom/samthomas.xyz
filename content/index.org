@@ -5,3 +5,5 @@ This is my webiste and it is made using emacs org mode
 ** Blog
 - [[./posts/01-docker-double-stage-build.org][Simple double stage Golang docker image]]
 - [[./posts/02-private-docker-registry-inside-kubernetes.org][Using private docker registry inside Kubernetes]]
+- [[./posts/03-kubernetes-ingressclass-error.org][Kubernetes IngressClass | error="ingress does not contain a valid IngressClass"]]
+  
