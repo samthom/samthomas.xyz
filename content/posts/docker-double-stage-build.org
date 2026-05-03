@@ -1,5 +1,7 @@
 #+title:Simple double stage Golang docker image
 #+date: 2021-07-04
+#+filetags: :golang:containers:
+#+HTML: <p class="tags">Tags: golang, containers</p>
 
 
 The efficient way to run golang app inside docker is to convert it to the binary and run. It is one of the advantage of compiled programming languages against interpreted programming languages.

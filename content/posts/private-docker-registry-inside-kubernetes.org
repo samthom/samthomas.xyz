@@ -1,5 +1,7 @@
 #+title: Using Private docker registry inside Kuberenetes
 #+date: 2021-08-06
+#+filetags: :kubernetes:devops:docker
+
 ** Requirements
 - Kubernetes cluster (Access to the cluster via kubectl)
 - Private docker registry (I use Digital Ocean for demo)
@@ -8,7 +10,9 @@
 Accessing public images in a public docker registry like Dockerhub is the default behaviour of a kubernetes cluster, unless you want to integrate your own private registry to access private docker images for obvious security reasons. Cloud service providers like AWS, Digital Ocean provides easy integration between own docker registry to managed kubernetes.
 But configuring a baremetal kubernetes cluster to access your private registry comes with couple of steps including updating the deployment/pod yaml. I am using digital ocean docker registry for the reference. But steps are same for most of the providers.
 
-> If you don’t have a cluster for demo. Check out [[https://kind.sigs.k8s.io/][Kind]]. Kind helps you to run a kubernetes cluster locally in minutes. Or else you can use Katacoda or [[https://labs.play-with-k8s.com/][Play with kubernetes]].
+#+begin_quote
+If you don’t have a cluster for demo. Check out [[https://kind.sigs.k8s.io/][Kind]]. Kind helps you to run a kubernetes cluster locally in minutes. Or else you can use Katacoda or [[https://labs.play-with-k8s.com/][Play with kubernetes]].
+#+end_quote
 
 ** Step 1
 *** Dockerconfig.json

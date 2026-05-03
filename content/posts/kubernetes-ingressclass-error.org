@@ -1,5 +1,6 @@
 #+title: Kubernetes IngressClass | error="ingress does not contain a valid IngressClass"
 #+date: 2022-07-11
+#+filetags: :kubernetes:devops:
 
 If you have come across this error after updating Kubernetes to the latest version, this solution should work.
 ~IngressClass~ is ingress resource that was added in Kubernetes 1.18 helps to target a specific Ingress controller while running multiple ingress controller in a single cluster.

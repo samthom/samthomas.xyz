@@ -1,0 +1,12 @@
+#+title: About
+
+
+Hello There,
+
+I am a boring ancient human being who still code with bare hands and think with human brain. I like to waste my time with procastinating and writing bugs. In fact I am a professional software bug writer
+with multiple years of experience.
+I like to read sci-fi novels and philosophy books and I am a huge fan of Computer Science, Emacs and Open source. 
+
+I am firm believer of simplicty and openness. So I would like to share all my stupidty as pixels here. I am not an expert in any of the topics. I am a *hitchicker* in the world of computer science and philosophy
+who is still learning this universe.
+
