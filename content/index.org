@@ -1,6 +1,5 @@
 #+TITLE: Posts
 
-- [[file:about][About]] -- 02 May 2026
 - [[file:posts/private-docker-registry-inside-kubernetes][Using Private docker registry inside Kuberenetes]] -- 02 May 2026
 - [[file:posts/docker-double-stage-build][Simple double stage Golang docker image]] -- 01 May 2026
 - [[file:posts/kubernetes-ingressclass-error][Kubernetes IngressClass | error="ingress does not contain a valid IngressClass"]] -- 01 May 2026
