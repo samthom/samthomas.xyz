@@ -64,7 +64,7 @@
 ;; such as images and css style files.
 (setq org-publish-project-alist
       `(("pages"
-	 :base-directory "~/Documents/Projects/samthomas.xyz/content"
+	 :base-directory "./content"
 	 :base-extension "org"
 	 :recursive t
 	 :with-author nil
@@ -72,7 +72,7 @@
 	 :section-numbers nil
 	 :with-toc nil
 	 :time-stamp-file nil
-	 :publishing-directory "~/Documents/Projects/samthomas.xyz/build"
+	 :publishing-directory "./build"
 	 ;; Custom publishing function is used for desired build. Pages are exported to `./posts/<topic>/index.html`.
 	 ;; This helps with clean routing when hosted statically.
 	 :publishing-function sam/org-html-publish-to-html
@@ -91,10 +91,10 @@
 	 )
 
 	("static"
-	 :base-directory "~/Documents/Projects/samthomas.xyz/content"
+	 :base-directory "./content"
 	 :base-extension "css\\|txt\\|jpg\\|gif\\|png"
 	 :recursive t
-	 :publishing-directory "~/Documents/Projects/samthomas.xyz/build"
+	 :publishing-directory "./build"
 	 :publishing-function org-publish-attachment)
 
 	("samthomas.xyz" :components ("pages" "static"))))
