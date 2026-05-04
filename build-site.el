@@ -92,7 +92,7 @@
 
 	("static"
 	 :base-directory "./content"
-	 :base-extension "css\\|txt\\|jpg\\|gif\\|png"
+	 :base-extension "css\\|js\\|txt\\|jpg\\|gif\\|png"
 	 :recursive t
 	 :publishing-directory "./build"
 	 :publishing-function org-publish-attachment)
@@ -110,9 +110,9 @@
       
       ;; Custom html components for style, header and footer
       org-html-head
-      "<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/sakura.css/css/sakura-dark.css\" type=\"text/css\">
-       <link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/arta.min.css\">
-       <script src=\"https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js\"></script>
+      "<link rel=\"stylesheet\" href=\"/sakura-dark.min.css\" type=\"text/css\">
+       <link rel=\"stylesheet\" href=\"/arta.min.css\">
+       <script src=\"/highlight.min.js\"></script>
        <script>hljs.highlightAll();</script>
        <link rel=\"stylesheet\" href=\"/style.css\" type=\"text/css\"/>"
 
